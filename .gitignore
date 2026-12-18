@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+brag-output*/
+*.mp4
+*.jpg
+.bak
